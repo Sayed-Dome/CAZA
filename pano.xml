@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node4" hassounds="1" appversion="7.1.11" apprev="21010">
+  <panorama id="node4">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-7.29486" fov="120" pan="41.0345"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Meeting 01" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node4" tags="CAZA">
+      <mapcoords y="-0.804749" x_floorplan_percent="28.6061" y_floorplan_percent="28.6133" mapid="Plan" x="0.648193"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 01" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="-87.4831" url="{node3}"/>
+      <hotspot title="Lobby 04" description="" id="Point03" target="141.419/0/120" skinid="ht_node" tilt="0" pan="-87.3301" url="{node15}"/>
+      <hotspot title="Gaming Area" description="" id="Point04" target="$fwd" skinid="ht_node" tilt="0" pan="146.976" url="{node7}"/>
+      <hotspot title="Office 01" description="" id="Point05" target="$fwd" skinid="ht_node" tilt="0" pan="-44.5965" url="{node2}"/>
+      <hotspot title="Meeting 02" description="" id="Point02" target="$fwd" skinid="ht_node" tilt="0" pan="34.5923" url="{node5}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-8.39129" fov="120" pan="-56.1944"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Meeting 02" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node5" tags="CAZA">
+      <mapcoords y="-0.486145" x_floorplan_percent="18.9091" y_floorplan_percent="17.2852" mapid="Plan" x="0.428467"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Office 01" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="-83.0346" url="{node2}"/>
+      <hotspot title="Meeting 01" description="" id="Point02" target="$fwd" skinid="ht_node" tilt="0" pan="-145.408" url="{node4}"/>
+      <hotspot title="Gaming Area" description="" id="Point03" target="$fwd" skinid="ht_node" tilt="0" pan="-179.514" url="{node7}"/>
+      <hotspot title="Lobby 01" description="" id="Point04" target="$fwd" skinid="ht_node" tilt="0" pan="-123.224" url="{node3}"/>
+      <hotspot title="Canteen" description="" id="Point05" target="93.2572/0/120" skinid="ht_node" tilt="0" pan="-84.3554" url="{node1}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node1">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-7.18504" fov="120" pan="-72.2123"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Canteen" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node1" tags="CAZA">
+      <mapcoords y="-0.392761" x_floorplan_percent="60.6061" y_floorplan_percent="13.9648" mapid="Plan" x="1.37329"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 04" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="-137.255" url="{node15}"/>
+      <hotspot title="Lobby 01" description="" id="Point02" target="$fwd" skinid="ht_node" tilt="0" pan="130.162" url="{node3}"/>
+      <hotspot title="Office 01" description="" id="Point04" target="-156.311/0/120" skinid="ht_node" tilt="0" pan="93.2572" url="{node2}"/>
+      <hotspot title="Meeting 02" description="" id="Point03" target="-145.408/0/120" skinid="ht_node" tilt="0" pan="95.6446" url="{node5}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-4.81376" fov="120" pan="113.87"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Office 01" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node2" tags="CAZA">
+      <mapcoords y="-0.411987" x_floorplan_percent="45.697" y_floorplan_percent="14.6484" mapid="Plan" x="1.03546"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 01" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="160.216" url="{node3}"/>
+      <hotspot title="Canteen" description="" id="Point02" target="-86.6661/0/120" skinid="ht_node" tilt="0" pan="-86.7428" url="{node1}"/>
+      <hotspot title="Office 02" description="" id="Point03" target="54.6987/0/120" skinid="ht_node" tilt="0" pan="-156.311" url="{node8}"/>
+      <hotspot title="Meeting 01" description="" id="Point04" target="$fwd" skinid="ht_node" tilt="0" pan="135.403" url="{node4}"/>
+      <hotspot title="Meeting 02" description="" id="Point05" target="$fwd" skinid="ht_node" tilt="0" pan="96.9654" url="{node5}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-6.24234" fov="120" pan="139.26"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Office 02" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node8" tags="CAZA">
+      <mapcoords y="-1.10687" x_floorplan_percent="59.1515" y_floorplan_percent="39.3555" mapid="Plan" x="1.34033"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 02" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="93.1221" url="{node6}"/>
+      <hotspot title="Office 01" description="" id="Point02" target="-86.7428/0/120" skinid="ht_node" tilt="0" pan="23.6888" url="{node2}"/>
+      <hotspot title="Lobby 01" description="" id="Point03" target="178.137/0/120" skinid="ht_node" tilt="0" pan="54.6987" url="{node3}"/>
+      <hotspot title="Office 07" description="" id="Point04" target="$fwd" skinid="ht_node" tilt="0" pan="150.388" url="{node14}"/>
+      <hotspot title="Lobby 04" description="" id="Point05" target="$fwd" skinid="ht_node" tilt="0" pan="-46.3119" url="{node15}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-2.59214" fov="120" pan="-148.827"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Lobby 01" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node3" tags="CAZA">
+      <mapcoords y="-0.793762" x_floorplan_percent="39.6364" y_floorplan_percent="28.2227" mapid="Plan" x="0.898132"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 04" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="-87.2829" url="{node15}"/>
+      <hotspot title="Lobby 02" description="" id="Point02" target="$fwd" skinid="ht_node" tilt="0" pan="178.137" url="{node6}"/>
+      <hotspot title="Office 01" description="" id="Point03" target="$fwd" skinid="ht_node" tilt="0" pan="-19.7843" url="{node2}"/>
+      <hotspot title="Meeting 01" description="" id="Point04" target="$fwd" skinid="ht_node" tilt="0" pan="92.5169" url="{node4}"/>
+      <hotspot title="Canteen" description="" id="Point05" target="$fwd" skinid="ht_node" tilt="0" pan="-49.838" url="{node1}"/>
+      <hotspot title="Office 02" description="" id="Point06" target="23.6888/0/120" skinid="ht_node" tilt="0" pan="-125.301" url="{node8}"/>
+      <hotspot title="Meeting 02" description="" id="Point07" target="$fwd" skinid="ht_node" tilt="0" pan="56.7764" url="{node5}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-2.06888" fov="120" pan="-154.997"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Lobby 02" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node6" tags="CAZA">
+      <mapcoords y="-1.13159" x_floorplan_percent="39.1515" y_floorplan_percent="40.2344" mapid="Plan" x="0.887146"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 01" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="-1.86262" url="{node3}"/>
+      <hotspot title="Lobby 03" description="" id="Point02" target="$fwd" skinid="ht_node" tilt="0" pan="179.241" url="{node9}"/>
+      <hotspot title="Office 02" description="" id="Point03" target="$fwd" skinid="ht_node" tilt="0" pan="-86.8779" url="{node8}"/>
+      <hotspot title="Gaming Area" description="" id="Point04" target="$fwd" skinid="ht_node" tilt="0" pan="90.3472" url="{node7}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-4.44691" fov="120" pan="87.1049"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Gaming Area" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node7" tags="CAZA">
+      <mapcoords y="-1.13434" x_floorplan_percent="19.1515" y_floorplan_percent="40.332" mapid="Plan" x="0.43396"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 02" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="-89.6528" url="{node6}"/>
+      <hotspot title="Lobby 03" description="" id="Point02" target="90/0/120" skinid="ht_node" tilt="0" pan="-132.622" url="{node9}"/>
+      <hotspot title="Meeting 01" description="" id="Point03" target="$fwd" skinid="ht_node" tilt="0" pan="-33.0239" url="{node4}"/>
+      <hotspot title="Office 03" description="" id="Point04" target="$fwd" skinid="ht_node" tilt="0" pan="172.405" url="{node10}"/>
+      <hotspot title="Meeting 02" description="" id="Point05" target="$fwd" skinid="ht_node" tilt="0" pan="0.485546" url="{node5}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-1.63813" fov="120" pan="35.5154"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Lobby 03" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node9" tags="CAZA">
+      <mapcoords y="-1.54633" x_floorplan_percent="38.9091" y_floorplan_percent="54.9805" mapid="Plan" x="0.881653"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 02" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="-0.75884" url="{node6}"/>
+      <hotspot title="Office 04" description="" id="Point02" target="$fwd" skinid="ht_node" tilt="0" pan="179.403" url="{node11}"/>
+      <hotspot title="Office 07" description="" id="Point03" target="$fwd" skinid="ht_node" tilt="0" pan="-76.5782" url="{node14}"/>
+      <hotspot title="Office 03" description="" id="Point04" target="$fwd" skinid="ht_node" tilt="0" pan="90" url="{node10}"/>
+      <hotspot title="Gaming Area" description="" id="Point05" target="-89.6528/0/120" skinid="ht_node" tilt="0" pan="47.3783" url="{node7}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node10">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-3.37273" fov="120" pan="-54.2187"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Office 03" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node10" tags="CAZA">
+      <mapcoords y="-1.54633" x_floorplan_percent="16.7273" y_floorplan_percent="54.9805" mapid="Plan" x="0.379028"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 03" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="-90" url="{node9}"/>
+      <hotspot title="Office 04" description="" id="Point02" target="107.308/0/120" skinid="ht_node" tilt="0" pan="-117.81" url="{node11}"/>
+      <hotspot title="Gaming Area" description="" id="Point03" target="$fwd" skinid="ht_node" tilt="0" pan="-7.59464" url="{node7}"/>
+      <hotspot title="Office 05" description="" id="Point04" target="$fwd" skinid="ht_node" tilt="0" pan="168.555" url="{node12}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-3.40765" fov="120" pan="170.263"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Office 04" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node11" tags="CAZA">
+      <mapcoords y="-1.81" x_floorplan_percent="38.7879" y_floorplan_percent="64.3555" mapid="Plan" x="0.878906"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 03" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="-0.596809" url="{node9}"/>
+      <hotspot title="Office 05" description="" id="Point02" target="$fwd" skinid="ht_node" tilt="0" pan="107.308" url="{node12}"/>
+      <hotspot title="Office 03" description="" id="Point03" target="-90/0/120" skinid="ht_node" tilt="0" pan="62.1896" url="{node10}"/>
+      <hotspot title="Office 06" description="" id="Point04" target="$fwd" skinid="ht_node" tilt="0" pan="-120.37" url="{node13}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node12">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="3.39284" fov="120" pan="-118.615"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Office 05" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node12" tags="CAZA">
+      <mapcoords y="-1.99402" x_floorplan_percent="12.7273" y_floorplan_percent="70.8984" mapid="Plan" x="0.288391"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Office 04" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="-72.6915" url="{node11}"/>
+      <hotspot title="Office 06" description="" id="Point02" target="18.0228/0/120" skinid="ht_node" tilt="0" pan="-93.8447" url="{node13}"/>
+      <hotspot title="Office 03" description="" id="Point03" target="$fwd" skinid="ht_node" tilt="0" pan="-11.4451" url="{node10}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node13">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-5.78817" fov="120" pan="-106.013"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Office 06" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node13" tags="CAZA">
+      <mapcoords y="-2.06268" x_floorplan_percent="57.8182" y_floorplan_percent="73.3398" mapid="Plan" x="1.31012"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Office 07" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="18.0228" url="{node14}"/>
+      <hotspot title="Office 05" description="" id="Point02" target="-72.6915/0/120" skinid="ht_node" tilt="0" pan="86.1553" url="{node12}"/>
+      <hotspot title="Office 04" description="" id="Point03" target="$fwd" skinid="ht_node" tilt="0" pan="59.6302" url="{node11}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node14">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="2.36088" fov="120" pan="-165.469"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Office 07" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node14" tags="CAZA">
+      <mapcoords y="-1.48865" x_floorplan_percent="49.5758" y_floorplan_percent="52.9297" mapid="Plan" x="1.12335"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 03" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="103.422" url="{node9}"/>
+      <hotspot title="Office 06" description="" id="Point02" target="$fwd" skinid="ht_node" tilt="0" pan="-161.977" url="{node13}"/>
+      <hotspot title="Lobby 04" description="" id="Point03" target="92.6699/0/120" skinid="ht_node" tilt="0" pan="-38.5812" url="{node15}"/>
+      <hotspot title="Office 02" description="" id="Point04" target="$fwd" skinid="ht_node" tilt="0" pan="-29.6115" url="{node8}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <panorama id="node15">
+    <input leveltilesize="510" width="1024" levelbias="0.400" levelingpitch="0" overlap="1" levelingroll="0" height="1024" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000">
+      <level predecode="0" width="1024" height="1024" preload="0"/>
+      <level predecode="0" width="512" height="512" preload="0"/>
+      <level predecode="1" width="256" height="256" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start projection="4" tilt="-1.55878" fov="120" pan="63.2463"/>
+      <flyin projection="9" tilt="-90" fov="170" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max fovstereographic="330" scaletofit="1" tilt="90" fov="140" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata title="Lobby 04" datetime="10/22/2025 2:23 PM" description="" latitude="" comment="" longitude="" source="" customnodeid="" info="" copyright="" heading="0" author="" altitude="-3048.00" nodeid="node15" tags="CAZA">
+      <mapcoords y="-0.75531" x_floorplan_percent="75.3939" y_floorplan_percent="26.8555" mapid="Plan" x="1.70837"/>
+    </userdata>
+    <hotspots smoothmovement="0" width="180" height="20" wordwrap="1">
+      <label width="180" borderalpha="1" border="1" textcolor="0x000000" textalpha="1" bordercolor="0x000000" backgroundalpha="1" height="20" enabled="1" background="1" backgroundcolor="0xffffff" borderradius="1" wordwrap="1"/>
+      <polystyle bordercolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" handcursor="1" mode="0"/>
+      <hotspot title="Lobby 01" description="" id="Point01" target="$fwd" skinid="ht_node" tilt="0" pan="92.7171" url="{node3}"/>
+      <hotspot title="Canteen" description="" id="Point02" target="$fwd" skinid="ht_node" tilt="0" pan="42.7454" url="{node1}"/>
+      <hotspot title="Office 07" description="" id="Point04" target="-161.977/0/120" skinid="ht_node" tilt="0" pan="141.419" url="{node14}"/>
+      <hotspot title="Meeting 01" description="" id="Point05" target="-66.9712/0/120" skinid="ht_node" tilt="0" pan="92.6699" url="{node4}"/>
+      <hotspot title="Office 02" description="" id="Point06" target="$fwd" skinid="ht_node" tilt="0" pan="133.688" url="{node8}"/>
+    </hotspots>
+    <media>
+      <sound level="1.000" tilt="-1.000" field="90.000" pan="-1.000" nodechangekeep="1" loop="0" tiltsize="10.000" ambientlevel="0.000" id="_background" pansize="10.000" mode="0" startmutedmobile="0">
+        <source mono="0" url="media/Birraj - Waltz in A Minor B150 Op Posth.mp3"/>
+      </sound>
+    </media>
+    <transition zoomout="0" softedge="0" zoomfov="40" zoomspeed="2" delay="none" blendcolor="0x000000" zoomoutpause="1" blendtime="1" zoomafteroutfov="40" enabled="1" zoomin="0" type="crossdissolve" zoomafterinfov="140"/>
+    <animation syncanimationwithvideo="0" clipsrandom="0" useinautorotation="0" animsequence="Animation01"/>
+    <control speedwheel="1" lockedwheel="0" contextfullscreen="1" simulatemass="1" lockedkeyboard="0" lockedkeyboardzoom="0" sensitivity="8" invertcontrol="1" invertwheel="0" zoomcentercursor="1" contextprojections="0" lockedmouse="0" hideabout="0" contextvr="1" dblclickfullscreen="0" rubberband="0"/>
+  </panorama>
+  <masternode>
+    <userdata title="Cazasouq Office By Dome" description="" copyright="" comment="" author="" tags=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+  <map title="" width="3300" crispedges="0" zoomlevels="1" bgcolor="rgba(255, 255, 255, 1)" transparent="0" id="Plan" height="4096" index="0" floorplannorth="0" type="file" tileformat="png"/>
+</tour>
